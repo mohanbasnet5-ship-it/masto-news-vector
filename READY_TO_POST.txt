@@ -1,4 +1,11 @@
 READY TO POST — NepalPulse
-Updated: 2026-11-30 11:47 NPT
+Updated: 2026-12-05 05:11 NPT
+3 articles ready
+════════════════════════════════════════════════════════════════
 
-No fresh articles in queue right now.
+Copy any post below and paste into Facebook.
+After posting, run: python3 nepalpulse/mark_posted.py <number>
+
+════════════════════════════════════════════════════════════════
+
+
