@@ -1,5 +1,5 @@
 READY TO POST — NepalPulse
-Updated: 2026-12-08 20:35 NPT
+Updated: 2026-12-10 06:01 NPT
 8 articles ready
 ════════════════════════════════════════════════════════════════
 
@@ -8,17 +8,4 @@ After posting, run: python3 nepalpulse/mark_posted.py <number>
 
 ════════════════════════════════════════════════════════════════
 
-── POST 1  |  Morung Express  |  Dec 08 19:49 NPT
 
-India triumphs over Nepal in Women’s T20 Cricket Series for the Visually Impaired, wins series 5-0
-
-Gurugram, December 8 (IANS): An unbeaten 57 off 50 balls by opener Sunita Srathe (B2) helped India Women beat Nepal-Women by six wickets in the fifth and final T20I clash to make a clean sweep of the Women’s T20 Cricket Series for the Visually Impaired, which concluded at The Ball Park Cricket Ground, Gurugram, on Tuesday.
-
-नेपालको वैदेशिक नीतिबारे तपाईंको के विचार छ? 💬
-
-https://www.morungexpress.com/india-triumphs-over-nepal-in-womens-t20-cricket-series-for-the-visually-impaired-wins-series-5-0
-
-@NepalPolicePHQ
-#NepalSociety #NepalPulse 🇳🇵
-
-────────────────────────────────────────────────────────────────
